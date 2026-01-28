@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E4FFF7;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #5EC56D;
+    color: white;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+}
+
+.menu a {
+    color: #5EC56D;
+    font-weight: bold;
+    text-decoration: none;
+}
+
